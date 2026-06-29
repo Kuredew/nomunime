@@ -1,0 +1,10 @@
+<media-time-slider class="media-slider">
+	<div class="media-slider-track">
+		<div class="media-slider-track-fill media-slider-track"></div>
+		<div class="media-slider-progress media-slider-track"></div>
+	</div>
+	<div class="media-slider-thumb"></div>
+</media-time-slider>
+
+<style>
+</style>

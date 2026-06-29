@@ -1,0 +1,21 @@
+@import 'kampsy-ui/theme.css';
+
+@source '../../node_modules/kampsy-ui/dist';
+
+@import '@fontsource-variable/geist/index.css';
+@import 'tailwindcss';
+
+* {
+	font-family: 'Geist Variable';
+}
+
+html {
+	overflow: auto;
+}
+
+@layer base {
+	* {
+		scrollbar-width: thin;
+		scrollbar-color: var(--color-neutral-50) transparent;
+	}
+}

@@ -1,0 +1,41 @@
+.media-slider {
+	position: relative;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	padding: 20px;
+	cursor: pointer;
+}
+
+.media-slider-track {
+	position: absolute;
+	width: 100%;
+	height: 3px;
+	background-color: #ffffff20;
+	border-radius: 20px;
+	transition: height 0.2s ease-out;
+}
+
+.media-slider:hover .media-slider-track {
+	height: 6px;
+}
+
+.media-slider-thumb {
+	position: absolute;
+	left: var(--slider-fill);
+	width: 5px;
+	height: 20px;
+	border-radius: 100px;
+	background-color: white;
+}
+
+.media-slider-track-fill {
+	background-color: white;
+	width: var(--slider-fill, 0%);
+}
+
+.media-slider-progress {
+	background-color: #ffffff60;
+	width: var(--slider-progress, 0%);
+}

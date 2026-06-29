@@ -1,0 +1,17 @@
+# Stream Check
+GET https://phs1.krakencloud.net/play/video/ZDAyZGVjZGRiNTAzODRhOIUVIjHKCaGm6diP9eOpwVN-W_W69J9fJulfhP-feh-NlVu8ZuEnUtvd1LuJ5UfAT6yBGpsmdww8tiTXHjVnz7MeuevtvbOuKHjvvyPxSDOdPhnnUFjBo6y3jodY4qpSJnYEConErqpl7NnybnEsgQY
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+Accept: */*
+Accept-Encoding: identity;q=1, *;q=0
+Accept-Language:  id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7
+If-Range:  "6a3dbfa6-10270845"
+Priority: i
+Range: bytes=166461440-269910015
+Referer: https://krakenfiles.com/
+sec-ch-ua: "Google Chrome";v="149", "Chromium";v="149", "Not)A;Brand";v="24"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+sec-fetch-dest: video
+sec-fetch-mode: no-cors
+sec-fetch-site: cross-site
+sec-fetch-storage-access: active

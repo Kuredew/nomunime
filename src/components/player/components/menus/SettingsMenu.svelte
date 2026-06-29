@@ -1,0 +1,31 @@
+<media-menu class="vds-menu">
+	<media-menu-button class="vds-menu-button vds-button" aria-label="Settings">
+		<media-icon type="settings" class="vds-rotate-icon vds-icon"></media-icon>
+	</media-menu-button>
+	<media-menu-items class="vds-menu-items" placement="top">
+		<!-- Menu Items + Submenus -->
+
+		<media-menu class="vds-menu">
+			<!-- Button -->
+			<media-menu-button class="vds-menu-item">
+				<media-icon type="chevron-left" class="vds-menu-close-icon"></media-icon>
+				<media-icon type="settings-menu" class="vds-icon"></media-icon>
+				<span class="vds-menu-item-label">Quality</span>
+				<span class="vds-menu-item-hint" data-part="hint"></span>
+				<media-icon type="chevron-right" class="vds-menu-open-icon"></media-icon>
+			</media-menu-button>
+			<!-- Items -->
+			<media-menu-items class="vds-menu-items">
+				<media-quality-radio-group class="vds-radio-group">
+					<template>
+						<media-radio class="vds-radio">
+							<media-icon class="vds-icon" type="check"></media-icon>
+							<span class="vds-radio-label" data-part="label"></span>
+							<span class="vds-radio-hint" data-part="bitrate"></span>
+						</media-radio>
+					</template>
+				</media-quality-radio-group>
+			</media-menu-items>
+		</media-menu>
+	</media-menu-items>
+</media-menu>
