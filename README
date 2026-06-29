@@ -1,5 +1,4 @@
-```
-# nomunime
+< about nomunime >
 
 nomunime is a web app for watching anime that retrieves data via web scraping from otakudesu.
 
@@ -8,4 +7,3 @@ nomunime was created solely for educational and experimental purposes using Svel
 If you’d like to try it out without any issues, you can clone this project, install it with pnpm, and run it with `pnpm run dev`.
 
 Licensed with MIT License
-```
